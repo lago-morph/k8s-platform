@@ -104,6 +104,10 @@ cloud sandbox, often the owner's name on the host. A bead assigned to someone el
 
 ### Using it
 
+Run each `bd` command as one plain command with literal text: no `$(...)`, pipes, `&&` or `;`
+(work out values like the date first). The repo allows plain `bd` commands; anything fancier makes
+auto mode stop and ask the owner.
+
 ```bash
 bd ready                         # unblocked work
 bd show <id>                     # details (--json shows text bd hides, like <placeholders>)
