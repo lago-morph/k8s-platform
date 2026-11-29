@@ -400,6 +400,11 @@ graph with full history; the Part 5 clean-up shipped as one PR, with two
 changes to the design (below). The `beads-dolt-data` branch is untouched at
 `b08e137…`.
 
+> **2026-11-28 (later):** the owner had `beads-dolt-data` and `__dolt_remote_info__` deleted from
+> GitHub. DoltHub holds the same history (666 commits at deletion), and the owner keeps two
+> copies of the pre-migration data in a Cloudflare R2 bucket (including the git bundle of
+> `beads-dolt-data` at `b08e137` listed in Part 3).
+
 | Step | Result |
 |---|---|
 | 3.0 | Passed: no marker, no bd/dolt processes, branch at `b08e137…`, bd 1.2.2, 175 records. dolt tarball hash matched. `dolt creds check` succeeded |
